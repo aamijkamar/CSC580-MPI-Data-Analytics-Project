@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DatasetGenerator/DatasetGenerator.vcxproj" Id="be1ecc5d-f968-45d9-aca1-4910c8c89c17" />
+  <Project Path="SequentialAnalytics/SequentialAnalytics.vcxproj" Id="1747d301-9274-4682-922f-888d38912bf3" />
+</Solution>

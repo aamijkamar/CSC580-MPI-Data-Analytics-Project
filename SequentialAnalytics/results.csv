@@ -1,0 +1,18 @@
+Metric,Value
+Dataset Size,10000000
+Mean,5000.71
+Variance,8.33309e+06
+Standard Deviation,2886.71
+Minimum,0.000656645
+Maximum,10000
+Statistics Time (ms),56.6642
+Histogram Bin Count,10
+Histogram Time (ms),85.6955
+Sorting Time (ms),5401.32
+Pearson Correlation,-0.000196539
+Correlation Time (ms),107.254
+Moving Average Window,10
+Moving Average Time (ms),1340
+Outlier Count,0
+Outlier Detection Time (ms),65.5409
+Total Execution Time (ms),9739.75

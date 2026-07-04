@@ -1,0 +1,15 @@
+Metric,Value
+Dataset Size,100000000
+Number of Processes,1
+Mean,5000.12
+Variance,8.33299e+06
+Standard Deviation,2886.69
+Minimum,0.000126499
+Maximum,10000
+Pearson Correlation,1
+Moving Average Window,10
+Moving Average Count,99999991
+Outlier Count,0
+Global Smallest Sorted Value,0.000126499
+Global Largest Sorted Value,10000
+Total MPI Time (ms),31544.5
